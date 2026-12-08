@@ -148,7 +148,7 @@ like. At the bottom of your `docs/learning.qmd` file, create a new level
 ````
 
 ::: {.callout-note appearance="minimal" collapse="true"}
-## Teacher note
+## :teacher: Teacher note
 
 Walk through how to use auto-completion.
 :::
@@ -337,7 +337,7 @@ with {{< var keybind.git >}}.
 ## :book: Reading task: Working with messy and tidy data
 
 ::: {.callout-note collapse="true"}
-## Teacher note
+## :teacher: Teacher note
 
 For the reading section, emphasize the characteristics of a "tidy"
 dataset.

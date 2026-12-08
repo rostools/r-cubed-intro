@@ -231,7 +231,7 @@ something like this:
 ## :book: Reading task: Basics of R
 
 ::: {.callout-note appearance="minimal" collapse="true"}
-## Teacher note
+## :teacher: Teacher note
 
 Let them read it over, then briefly go over the content again. We don't
 need to do most of this as a code-along, since we will be using them a

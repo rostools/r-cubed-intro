@@ -414,7 +414,7 @@ Git history with {{< var keybind.git >}}.
 ## :book: Reading task: Be careful with certain plots
 
 ::: {.callout-note appearance="minimal" collapse="true"}
-## Teacher note
+## :teacher: Teacher note
 
 For this section on the bar-with-standard-error plots, make sure to go
 over and emphasize the problems and major flaws with using this type of
@@ -462,7 +462,7 @@ Barplots hide interesting results. Artwork by
 **Time: \~6 minutes**
 
 ::: {.callout-note appearance="minimal" collapse="true"}
-## Teacher note
+## :teacher: Teacher note
 
 After they've read this section, go over it briefly and emphasize the
 "naming" vs "styling" issues topic.

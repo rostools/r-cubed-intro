@@ -1,7 +1,7 @@
 # Setting up an R project {#sec-setup-project}
 
 ::: {.callout-note collapse="true"}
-## Teacher note
+## :teacher: Teacher note
 
 Because it is the first session, take it slowly. Regularly check for
 learner's understanding and make use of the stickies/hats to do so.
