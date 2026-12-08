@@ -20,7 +20,7 @@ version control is and how to do it using Git within RStudio.
 ## :book: Reading task: What is version control? {#sec-what-is-version-control}
 
 ::: {.callout-note collapse="true"}
-## Instructor note
+## Teacher note
 
 Before starting this session, get them to share some of the things they
 discussed during the social activity.
@@ -171,7 +171,7 @@ learn to do shortly).
 ## :book: Reading task: Basics of Git {#sec-basics-of-git}
 
 ::: {.callout-note appearance="minimal" collapse="true"}
-## Instructor note
+## Teacher note
 
 Just like above, they've already read this section but should read it
 again to reinforce the concepts. Briefly go over it again, especially
@@ -263,7 +263,7 @@ width="100%"}
 ## Using Git in RStudio
 
 ::: {.callout-note collapse="true"}
-## Instructor note
+## Teacher note
 
 Since they will be using the Git interface quite a bit, really take your
 time walking through it and describing it. Show where things are and
@@ -310,7 +310,7 @@ RStudio.](../images/rstudio-git-interface.png){#fig-rstudio-git-interface}
     change.
 
 ::: {.callout-note collapse="true"}
-## Instructor note
+## Teacher note
 
 Do this part as a code-along, after having explained the above first.
 :::
@@ -337,7 +337,7 @@ your own memory.
 ## :book: Reading task: States of Git
 
 ::: {.callout-note collapse="true"}
-## Instructor note
+## Teacher note
 
 Verbally explain the below after they've read it to reinforce the
 concepts.
@@ -399,7 +399,7 @@ quick idea or reminder about the state of the project.
 ## Adding changes to the Git History
 
 ::: {.callout-note collapse="true"}
-## Instructor note
+## Teacher note
 
 For going over the Git history pane, demonstrate how you can open a file
 at that commit, so that nothing is ever lost.

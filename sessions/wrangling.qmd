@@ -64,7 +64,7 @@ then both `Insulin` and `Time` would be variables.
 ## Selecting specific columns in a dataset
 
 ::: {.callout-note appearance="minimal" collapse="true"}
-## :teacher: Instructor note
+## :teacher: Teacher note
 
 Take your time explaining the arguments and positions of things in the
 function.
@@ -103,7 +103,7 @@ When you run this code with {{< var keybind.run-code >}}, you will see
 that only the `Age` column is shown in the output.
 
 ::: {.callout-note appearance="minimal" collapse="true"}
-## :teacher: Instructor note
+## :teacher: Teacher note
 
 Open up and show the Environment pane to show that no new object has
 been created and explain the paragraph below. Reinforce that if you
@@ -204,7 +204,7 @@ repository.
 ## :book: Reading task: Chaining actions with the pipe
 
 ::: {.callout-note appearance="minimal" collapse="true"}
-## :teacher: Instructor note
+## :teacher: Teacher note
 
 Briefly go over this again, especially the examples given.
 :::
@@ -283,7 +283,7 @@ frame (or vector) as the first argument in order to work with the pipe.
 ## Renaming specific columns
 
 ::: {.callout-note appearance="minimal" collapse="true"}
-## :teacher: Instructor note
+## :teacher: Teacher note
 
 Take your time to explain the pipe operator and how it works.
 :::
@@ -432,7 +432,7 @@ post_meal_data |>
 ## Filtering data by row
 
 ::: {.callout-note appearance="minimal" collapse="true"}
-## :teacher: Instructor note
+## :teacher: Teacher note
 
 Emphasize the importance of being careful with logic conditions, that we
 humans are really bad at it.
@@ -460,7 +460,7 @@ stage, even for advanced R users.
 :::
 
 ::: {.callout-note appearance="minimal" collapse="true"}
-## :teacher: Instructor note
+## :teacher: Teacher note
 
 Show this table on the screen and briefly explain the first few to them.
 Mention that they can use this table as a reference for the rest of the
@@ -529,7 +529,7 @@ small_post_meal_data |>
 Looks like there is about half the people in the control group.
 
 ::: {.callout-note appearance="minimal" collapse="true"}
-## :teacher: Instructor note
+## :teacher: Teacher note
 
 Reinforce the importance of being very careful with combining logic
 conditions and to double and triple check that how you understand the
@@ -574,7 +574,7 @@ the human need to figure out what to do with the `NA` values before you
 use the logic condition on them.
 
 ::: {.callout-note appearance="minimal" collapse="true"}
-## :teacher: Instructor note
+## :teacher: Teacher note
 
 Return to having them code along with you.
 :::

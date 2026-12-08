@@ -1,7 +1,7 @@
 # Setting up an R project {#sec-setup-project}
 
 ::: {.callout-note collapse="true"}
-## Instructor note
+## Teacher note
 
 Because it is the first session, take it slowly. Regularly check for
 learner's understanding and make use of the stickies/hats to do so.
@@ -86,7 +86,7 @@ your analysis occurs), workspace (where all the R activity and output is
 temporarily saved), history, and documents.
 
 ::: {.callout-note appearance="minimal" collapse="true"}
-## :teacher: Instructor note
+## :teacher: Teacher note
 
 Briefly mention to the learners about challenges that can happen when
 using OneDrive, Dropbox, or other file synchronization services.
@@ -195,7 +195,7 @@ folder that explain a bit about what should be placed there. Briefly:
 ## :book: Reading task: What's in a (file) name?
 
 ::: {.callout-note appearance="minimal" collapse="true"}
-## :teacher: Instructor note
+## :teacher: Teacher note
 
 Briefly go over this section with them to reinforce what they read.
 :::
