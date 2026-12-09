@@ -12,7 +12,7 @@ document inside an R project.
 ## :book: Reading task: Different ways of importing data
 
 ::: {.callout-note appearance="minimal" collapse="true"}
-## :teacher: Instructor note
+## :teacher: Teacher note
 
 Very briefly go over this section again, mainly emphasizing that how you
 import your data depends on what data file format it is in.
@@ -128,7 +128,7 @@ message informs you what R is doing when reading in the data and gives
 some basic details about the data.
 
 ::: {.callout-note appearance="minimal" collapse="true"}
-## :teacher: Instructor note
+## :teacher: Teacher note
 
 Briefly explain the output of the `read_csv2()` function to them.
 :::
@@ -148,7 +148,7 @@ like. At the bottom of your `docs/learning.qmd` file, create a new level
 ````
 
 ::: {.callout-note appearance="minimal" collapse="true"}
-## Instructor note
+## :teacher: Teacher note
 
 Walk through how to use auto-completion.
 :::
@@ -293,7 +293,7 @@ Let's render the HTML document again with {{< var keybind.render >}} and
 see what changes.
 
 ::: {.callout-note appearance="minimal" collapse="true"}
-## :teacher: Instructor note
+## :teacher: Teacher note
 
 Briefly show these other options below to them on the screen and explain
 it, but don't get them to read it.
@@ -337,7 +337,7 @@ with {{< var keybind.git >}}.
 ## :book: Reading task: Working with messy and tidy data
 
 ::: {.callout-note collapse="true"}
-## Instructor note
+## :teacher: Teacher note
 
 For the reading section, emphasize the characteristics of a "tidy"
 dataset.
@@ -475,7 +475,7 @@ them?
     discussed and then go over the 7 things.
 
 ::: {.callout-note appearance="minimal" collapse="true"}
-## :teacher: Instructor note
+## :teacher: Teacher note
 
 The 6 main things are:
 

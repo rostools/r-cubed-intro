@@ -20,7 +20,7 @@ is a Git repository.
 ## "Remotes": Storing your repository online {#sec-remotes-setting-up}
 
 ::: {.callout-note collapse="true"}
-## Instructor note
+## :teacher: Teacher note
 
 Briefly go over this next section, especially highlighting the image.
 :::
@@ -57,7 +57,7 @@ graph TB
 Let's get familiar with the GitHub interface.
 
 ::: {.callout-note collapse="true"}
-## Instructor note
+## :teacher: Teacher note
 
 Go over the interface of GitHub, especially where repositories are
 listed, the sidebar of the landing page (of your account), and where
@@ -400,7 +400,7 @@ others out with issues.
 ## Synchronizing with GitHub
 
 ::: {.callout-note appearance="minimal" collapse="true"}
-## :teacher: Instructor note
+## :teacher: Teacher note
 
 Go through this section slowly, remembering to make use of the
 stickies/origami hats to check that everyone is following along.
@@ -443,7 +443,7 @@ change. You've now updated your project!
 ## :book: Reading task: Collaborating using Git and GitHub
 
 ::: {.callout-note appearance="minimal" collapse="true"}
-## Instructor note
+## :teacher: Teacher note
 
 After they've read the text, briefly go over the image and emphasize why
 collaborating this way makes things easier. If you have some personal

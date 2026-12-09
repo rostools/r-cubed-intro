@@ -85,7 +85,7 @@ tidied_post_meal_data |>
 We should get the max value of BMI in our data.
 
 ::: {.callout-note appearance="minimal" collapse="true"}
-## :teacher: Instructor note
+## :teacher: Teacher note
 
 Verbally explain this next paragraph about `na.rm`, but you don't need
 to code it.

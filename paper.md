@@ -68,7 +68,7 @@ researchers in the biomedical field, with a focus on diabetes research.
 
 The `r-cubed-intro` (Reproducible Research in R or R3) learning module is
 structured as a three-day workshop, with five sub-modules. We have specifically
-designed the module as an open educational resource that: 1) instructors can make
+designed the module as an open educational resource that: 1) teachers can make
 use of directly or modify for their own lessons; and, 2) learners can use
 independently or as a reference after participating in the workshop. All content
 is available for re-use under CC-BY License.
@@ -89,7 +89,7 @@ collaboration by teaching introductions to Git, GitHub, R Markdown, and data
 wrangling and visualization in R. While other resources for learning R and Git
 exist [@Bryan2019;@ChesterIsmay2019;@Lee2019], this module places a greater
 emphasis on reproducibility and the general workflow for doing data analysis. It
-also includes instructions targeted to other instructors to assist with re-use
+also includes instructions targeted to other teachers to assist with re-use
 of the material. This module is based on the experiences and needs of
 biomedical researchers, as it is an area that currently lacks sufficient
 training for these skills. The authors, all of whom work or have worked in
@@ -103,7 +103,7 @@ details on how this module can be re-used.
 The *target audience* for this learning resource is described in
 [*Welcome*](https://r-cubed-intro.rostools.org/) page.
 Briefly, we suggest: *learners* use the material during and after the workshop;
-*instructors of the workshop* use the module as a reference while teaching; and those
+*teachers of the workshop* use the module as a reference while teaching; and those
 *interested in teaching*, but who are still new to the knowledge or skills
 themselves, can use the content to build their own workshop. The target learner
 of the workshop is detailed in the
@@ -163,7 +163,7 @@ to help with troubleshooting and to facilitate a positive learning experience ov
 
 |Method|Description|Advantages|
 |---|---|---|
-|Participatory live-coding lessons|Participants join with instructors to write and troubleshoot code step-by-step.|Encourages participants to actively engage with the material, to build muscle memory through typing, and to learn how to handle mistakes, rather than passively observing content.|
+|Participatory live-coding lessons|Participants join with teachers to write and troubleshoot code step-by-step.|Encourages participants to actively engage with the material, to build muscle memory through typing, and to learn how to handle mistakes, rather than passively observing content.|
 ||||
 |Independent reading of specific sections|Participants read more concept-heavy content at their own pace.|Including reading activities provides diverse learning opportunities aside from listening skills, can be advantageous for non-native English speakers, and can slow the pace of learning to enhance retention.|
 ||||
@@ -174,18 +174,18 @@ to help with troubleshooting and to facilitate a positive learning experience ov
 Table: Description of pedagogical methods used throughout the workshop.
 
 The [*For Teachers*](https://r-cubed-intro.rostools.org/appendix/for-teachers) section
-further describes the teaching approach that instructors can adopt to improve
+further describes the teaching approach that teachers can adopt to improve
 learning outcomes.
 
 ## Experience of use in teaching and learning situations
 
 The learning module has been delivered several times as 3-4 day workshops.
-Instructors were graduate students or postdoctoral researchers from diverse
+teachers were graduate students or postdoctoral researchers from diverse
 fields within diabetes research, of whom most had relatively recently learned R
-themselves. Including late-novice or early-intermediate R users as instructors
+themselves. Including late-novice or early-intermediate R users as teachers
 makes communicating and relating to the learners easier and we believe it provides
 a better learning environment. A ratio of about 4-6 learners for every
-instructor/helper has proven to be most effective in past workshops.
+teacher/helper has proven to be most effective in past workshops.
 
 Workshop participants were mostly PhD and postdoctoral researchers in the field
 of diabetes, most of whom were beginners in terms of their exposure to R and
@@ -214,7 +214,7 @@ participants do too!
 
 We want to specifically thank the [Danish Diabetes Academy](https://www.ddeacademy.dk/)
 for hosting, organizing, and providing a space to build and grow this workshop.
-We also thank the instructors and helpers of the first version of the workshop
+We also thank the teachers and helpers of the first version of the workshop
 (João Santiago, Anna Schritz, Omar Silverman) for their early feedback during
 the first iteration.
 
